@@ -1,0 +1,12 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background: url("../img/fundoo.png");
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color:white;
+}
+
+.cabecalho{
+    text-align: center;
+}
